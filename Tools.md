@@ -1,1 +1,8 @@
 -Harvest for time tracking. 
+Harvest has a plugin for github, which allows me to track time on issues. This will help to log actual time spent on each issue. It's easy to use, only thing to do is to add Harvest and click "Track Time" button on the issue.
+
+-Zenhub for issue tracking, visualizing and time estimation. 
+Zenhub is great for many reasons:
+-You can add an estimation for each issue. (You can set story points for each issue, i currently assume 1 story point = 1 hour)
+-You can set start date for each milestone. This can be very useful for planning (and reporting in the future).
+-There is an additional layer called Epic. This is between issues and milestones. I currenly use Epics for big tasks and link the issues to Epics as sub-tasks.

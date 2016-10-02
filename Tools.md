@@ -1,9 +1,9 @@
 Every external tool -from the management of the issues to the development of the project- is explained here. 
 
-###  Harvest 
+###  [Harvest](https://www.getharvest.com/blog/2015/07/introducing-harvest-for-github-track-time-on-issues-and-pull-requests/) 
 Time tracking tool. Harvest has a plugin for github, which allows me to track time on issues. This will help to log actual time spent on each issue. It's easy to use, only thing to do is to add Harvest and click "Track Time" button on the issue.
 
-### Zenhub 
+### [Zenhub](https://www.zenhub.com/) 
 Issue tracking, visualizing and time estimation tool. Zenhub is great for many reasons:
 * You can add an estimation for each issue. (You can set story points for each issue, i currently assume 1 story point = 1 hour)
 * You can set start date for each milestone. This can be very useful for planning (and reporting in the future).

@@ -16,7 +16,7 @@ calculate total expenditure.
 2. The food consumed will be entered using information from an external DB. The USDA Food Database provides a DB as such.
 3. Based on the information provided, the system will compute information about the user’s energy intake and output as well as the balance (in terms of calories).
 4. It will show information about the food in terms of its weight and percentage of recommended intake (based on published
-[recommendations] (http://www.fda.gov/Food/GuidanceRegulation/).
+[recommendations] (http://www.fda.gov/Food/GuidanceRegulation/)).
 5. The system will also keep a list of foods that a person has had before (My Foods). The user will be able to search and browse these items and see their details.
 6. Finally the system will show the trend of nutritional and energy output for a given interval.
 7. The system may be developed using Tomcat/Java or Tornado/Python.

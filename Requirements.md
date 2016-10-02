@@ -1,3 +1,0 @@
-Project Requirements
-
-Initial requirements

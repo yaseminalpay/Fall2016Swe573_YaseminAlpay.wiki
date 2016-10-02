@@ -8,3 +8,6 @@ Issue tracking, visualizing and time estimation tool. Zenhub is great for many r
 * You can add an estimation for each issue. (You can set story points for each issue, i currently assume 1 story point = 1 hour)
 * You can set start date for each milestone. This can be very useful for planning (and reporting in the future).
 * There is an additional layer called Epic. This is between issues and milestones. I currenly use Epics for big tasks and link the issues to Epics as sub-tasks.
+
+### [Balsamiq](https://balsamiq.com/products/mockups/)
+Mockup and interface design tool. Easy and fast. Used Balsamiq to design the mockups of the project and added the images to [mockups folder](https://github.com/yaseminalpay/Fall2016Swe573_YaseminAlpay/tree/master/Mockups). 

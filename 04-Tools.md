@@ -1,4 +1,7 @@
+
 Every external tool -from the management of the issues to the development of the project- is explained here. 
+
+##Project Management & Time Tracking
 
 ###  [Harvest](https://www.getharvest.com/blog/2015/07/introducing-harvest-for-github-track-time-on-issues-and-pull-requests/) 
 Time tracking tool. Harvest has a plugin for github, which allows me to track time on issues. This will help to log actual time spent on each issue. It's easy to use, only thing to do is to add Harvest and click "Track Time" button on the issue.
@@ -11,3 +14,6 @@ Issue tracking, visualizing and time estimation tool. Zenhub is great for many r
 
 ### [Balsamiq](https://balsamiq.com/products/mockups/)
 Mockup and interface design tool. Easy and fast. Used Balsamiq to design the mockups of the project and added the images to [mockups folder](https://github.com/yaseminalpay/Fall2016Swe573_YaseminAlpay/tree/master/Mockups). 
+
+##Development
+Coming soon

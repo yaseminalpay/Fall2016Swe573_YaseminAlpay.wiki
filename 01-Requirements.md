@@ -56,7 +56,7 @@ Database will be used as an external DB to fetch food related nutritional data.
 
 7. Food & energy updates must be kept as a history.
 
-  User should see the food & activity log. He/she can pick a date to see how many calories spent, what was eaten and which sport was done that day. This log will be similar to today's log, only difference is that user can pick the date.
+  User should see the food & activity log. He/she can pick a date to see how many calories spent, what was eaten and which sport was done that day. This log will be similar to today's log, only difference is that user can pick the date. Items can be edited and deleted, like in "Today's Log."
 
 8. User should see the progress of the following items on a graph for a given time period:
     * Carbohydrate intake

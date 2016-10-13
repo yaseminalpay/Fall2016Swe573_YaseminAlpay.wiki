@@ -75,6 +75,7 @@ Database will be used as an external DB to fetch food related nutritional data.
         * If she spends 1400 cal today, her streak is lost. 
         * If she stays between 1020 - 1380 cal (%15 offset from 1200 cal) she will gain one more streak and the system 
         will say "3 Day Streak" tomorrow.
+
 ##Nonfunctional Requirements
 1. Metric system will be used for quantities.
 

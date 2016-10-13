@@ -1,59 +1,88 @@
-###General description
+##General description
 In this project an application to track food consumption and activities will be developed. Based on this data, the app will provide the user information about their performance in a given time interval. The USDA Food
 Database will be used as an external DB to fetch food related nutritional data.
 
 
-#Functional Requirements
-### User Actions 
-
-1. User Profile
-  1. User should create a profile.
+##Functional Requirements
+1. User must sign in/out to the system.
+  1. User should sign in to the system using e-mail and password.
+  2. If the user doesn't have an account yet, he/she will sign up using e-mail and password. This e-mail will be unique for all the users in the system. After sign up, user must create a profile. 
+  3. User should be able to sign out.
+  4. If the user doesn't remember the password, he/she should be able to recover the password by typing e-mail. Recover link should be sent to the user's e-mail.
+2. User must have a profile.
+  1. User must create a profile after sign up.
     1. User should enter following information when creating profile:
-      * Date of birth 
-      * Gender
-      * Height
-      * Weight
+      * User Name (Mandatory)
+      * Name (Mandatory)
+      * Date of birth (Mandatory)
+      * Gender 
+      * Height (Mandatory)
+      * Weight (Mandatory)
       * Desired weight
-      * Notes
+      * Notes (Free text)
     2. Goal calorie should be calculated automatically by information entered by the user. This goal calorie should be viewed in the profile.
     3. BMI should be calculated automatically by the formula BMI = Mass(kg) / Height(m)^2.
   2. User should be able to update the profile.
     1. User should be able to update weight as they lose or gain weight. 
     2. User should be able to update the goal calorie.
     3. BMI should not be editable manually but should be calculated again if weight or height information is changed.
+3. User must have a food log where he/she can enter food and view its details.
+    1. User should search for food from USDA database. User should enter the food name and possible list should appear.
+    2. User should also add food from "My Meals". (see Functional Requirement-4)
+    3. Frequently searched food items should appear on the top of the list. 
+    4. Food list should contain food name with nutritional info. (Macronutrients like protein, carb, fat and micronutrients like iron, calcium etc. )
+    5. After user finds the food from the list, he/she should choose the quantity of the food. Total calorie of the item will be calculated automatically.
+    6. User should enter food to today's log. He/she can also view the log and edit the log (Deleting existing items and edit items' quantities)
+    7. User should view all the macronutrition and micronutrition details of the food items in the log. This should be possible by clicking the item in the list. Other than that, only basic calorie info of the food item is shown. 
 
-2. Adding Food
-  1. User must be able to add information about food consumed. 
-    1. User will be able to search and find the type of food and enter the quantity so that the application can determine the nutritional value.
+4. My Meals: User should create his/her own meals.
+   User should be able to prepare special meals. Meal contains more than 1 food, so it will be easier for the user to add these food to the log, if the user has a habit of eating similar food everytime (The user will add the meal, instead of adding every food in the meal one by one).
+ 
+5. User should be able to see the goal calorie and goal nutrition info for the day. System will give feedback to the user of the consumption of calorie, macronutrition values (fat, carb, protein) and micronutrition values as percentage. 
 
-2.User must be able to add information about energy consumed. (Type of activity and duration). The application will
-calculate total expenditure.
+     Example: 
 
-3.Food & energy updates must be kept as a history.
+          * You have consumed %60 of your goal calorie. %40 (1100 cal) left. 
 
-### The application
-1. It will provide ideal requirements for the given profile for calories, gender, height) and BMI (Body Mass Index).
-2. The food consumed will be entered using information from an external DB. The USDA Food Database provides a DB as such.
-3. Based on the information provided, the system will compute information about the user’s energy intake and output as well as the balance (in terms of calories).
-4. It will show information about the food in terms of its weight and percentage of recommended intake (based on published
-[recommendations] (http://www.fda.gov/Food/GuidanceRegulation/)).
-5. The system will also keep a list of foods that a person has had before (My Foods). The user will be able to search and browse these items and see their details.
-6. Finally the system will show the trend of nutritional and energy output for a given interval.
-7. The system may be developed using Tomcat/Java or Tornado/Python.
+          * You have consumed %45 of your goal fat. %55 (170 gr) left.
 
-An important consideration is to gain and keep the attention of the users so that they enter data regularly and improve their fitness. User experience must be motivating.
+6. User should be able to add information about energy consumed. 
+    1. User should search for the activity type in the system.
+    2. User should find the type of activity in the possible list.
+    3. Frequently searched activities should appear on the top of the list. 
+    4. User should select the activity and total time and add it to the activity log. Total energy expenditure should be calculated according to this information.
+    5. In the activity log, items will be shown as:
 
----
+            1 hour 10 min of Running. (-150 cal)    
 
-#Nonfunctional Requirements
-### Requirements to Clarify
+7. Food & energy updates must be kept as a history.
 
-* Updates on the profile will be kept as history?
-* Will user add food and energy, but calorie itself?
-* Ideal requirements for the user: calorie intake and activity, or something more?
-* About 4 - It will show information about the food in terms of its weight and percentage of recommended intake (based on published [recommendations] (http://www.fda.gov/Food/GuidanceRegulation/).
-* Get attention: daily goals, motivating quotes, glass of water, day streak- healthy days etc.
-* Fixed meals
-* Food combination + my recipe
-* C25k program, tracking fitness?
-* Progress report
+  User should see the food & activity log. He/she can pick a date to see how many calories spent, what was eaten and which sport was done that day. This log will be similar to today's log, only difference is that user can pick the date.
+
+8. User should see the progress.
+
+9. The system should keep the attention of the users by using "The Daily Streak System".
+
+  **The Daily Streak System**
+
+    If the user can maintain the goal calories with %15 offset, he/she will gain the healthy day streak. This will indicate how many days the user is succesful of staying healthy. 
+
+      Example: 
+
+        * Janis is the user of our system and her goal calorie for a day is 1200. 
+        * She spent total of 1300 cal yesterday and 1150 cal the day before. 
+        * The system will say: "2 Day Streak". 
+        * If she spends 1400 cal today, her streak is lost. 
+        * If she stays between 1020 - 1380 cal (%15 offset from 1200 cal) she will gain one more streak and the system 
+        will say "3 Day Streak" tomorrow.
+##Nonfunctional Requirements
+1. Metric system will be used for quantities.
+
+##Other Requirements
+1. Using an API in the system is mandatory.
+2. The system will be developed using Tomcat/Java.
+
+
+
+
+

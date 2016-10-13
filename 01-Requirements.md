@@ -2,7 +2,6 @@
 In this project an application to track food consumption and activities will be developed. Based on this data, the app will provide the user information about their performance in a given time interval. The USDA Food
 Database will be used as an external DB to fetch food related nutritional data.
 
-
 ##Functional Requirements
 1. User must sign in/out to the system.
   1. User should sign in to the system using e-mail and password.
@@ -31,7 +30,7 @@ Database will be used as an external DB to fetch food related nutritional data.
     2. User should also add food from "My Meals". (see Functional Requirement-4)
     3. Frequently searched food items should appear on the top of the list. 
     4. Food list should contain food name with nutritional info. (Macronutrients like protein, carb, fat and micronutrients like iron, calcium etc. )
-    5. After user finds the food from the list, he/she should choose the quantity of the food. Total calorie of the item will be calculated automatically.
+    5. After user finds the food from the list, he/she should choose the quantity of the food. The unit of the quantity of the food may change with respect to what is provided in USDA database. Total calorie of the item will be calculated by quantity and food automatically.
     6. User should enter food to today's log. He/she can also view the log and edit the log (Deleting existing items and edit items' quantities)
     7. User should view all the macronutrition and micronutrition details of the food items in the log. This should be possible by clicking the item in the list. Other than that, only basic calorie info of the food item is shown. 
 
@@ -59,8 +58,19 @@ Database will be used as an external DB to fetch food related nutritional data.
 
   User should see the food & activity log. He/she can pick a date to see how many calories spent, what was eaten and which sport was done that day. This log will be similar to today's log, only difference is that user can pick the date.
 
-8. User should see the progress.
+8. User should see the progress of the following items on a graph for a given time period:
+    * Carbohydrate intake
+    * Fat intake
+    * Protein intake
+    * Iron intake
+    * Calcium intake
+    * Sodium intake
+    * Vitamin C intake...
+    * Any other micronutrients possible and
+    * Energy expenditure.
 
+  User should pick the dates and one of the options of this list in order to see the progress of these values in a time period.
+    
 9. The system should keep the attention of the users by using "The Daily Streak System".
 
   **The Daily Streak System**

@@ -7,9 +7,7 @@ Database will be used as an external DB to fetch food related nutritional data.
 ### User Actions 
 
 1. User Profile
-
- 1. User should create a profile.
-
+  1. User should create a profile.
     1. User should enter following information when creating profile:
       * Date of birth 
       * Gender
@@ -17,23 +15,16 @@ Database will be used as an external DB to fetch food related nutritional data.
       * Weight
       * Desired weight
       * Notes
+    2. Goal calorie should be calculated automatically by information entered by the user. This goal calorie should be viewed in the profile.
+    3. BMI should be calculated automatically by the formula BMI = Mass(kg) / Height(m)^2.
+  2. User should be able to update the profile.
+    1. User should be able to update weight as they lose or gain weight. 
+    2. User should be able to update the goal calorie.
+    3. BMI should not be editable manually but should be calculated again if weight or height information is changed.
 
-   2. Goal calorie should be calculated automatically by information entered by the user. This goal calorie should be viewed in the profile.
-
-   3. BMI should be calculated automatically by the formula BMI = Mass(kg) / Height(m)^2.
-
-
-2. User should be able to update the profile.
-
-  1. User should be able to update weight as they lose or gain weight. 
-
-  2. User should be able to update the goal calorie.
-
-  3. BMI should not be editable manually but should be calculated again if weight or height information is changed.
-
-FOOD & ACTIVITY
-
-1.User must be able to add information about food consumed. User will be able to search and find the type of food and enter the quantity so that the application can determine the nutritional value.
+2. Adding Food
+  1. User must be able to add information about food consumed. 
+    1. User will be able to search and find the type of food and enter the quantity so that the application can determine the nutritional value.
 
 2.User must be able to add information about energy consumed. (Type of activity and duration). The application will
 calculate total expenditure.

@@ -17,7 +17,7 @@
 |--- My Meals Page| 15.11.2016 | 22.11.2016      |  1 week |
 |--------- Creating My Meals Page| 15.11.2016 | 20.11.2016      |  4 days | 
 |--------- My Meals and Food Log Integration | 20.10.2016 | 22.11.2016      |  2 days | 
-|--- Log Out & Security Issues | 22.10.2016 | 29.11.2016      |  1 week | 
+|--- Log Out & Forgot password & Security Issues | 22.10.2016 | 29.11.2016      |  1 week | 
 |**Test** | 29.11.2016 | 09.12.2016      |  2 weeks | 
 |--- Unit tests | 29.11.2016 | 05.12.2016      |  1 week |
 |--- Other | 05.11.2016 | 09.12.2016      |  1 week | 

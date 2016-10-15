@@ -9,7 +9,7 @@
 |--- Creating Food Log | 21.10.2016 | 01.11.2016      | 10 days | 
 |--------- Retrieval from USDA API| 21.10.2016 | 24.10.2016      |  4 days | 
 |--------- Search Box and Calculate Calories| 24.10.2016 | 28.10.2016      |  4 days | 
-|--------- Creating DB for Food Log | 28.10.2016 | 01.11.2016      |  3 days |
+|--------- Creating DB for Food Log | 28.10.2016 | 01.11.2016      |  2 days |
 |--- Creating Activity Log| 01.11.2016 | 08.11.2016      |  1 week |
 |--------- Creating DB for Activity Log | 01.11.2016 | 05.11.2016      |  3 days |
 |--------- Search Box for Activity Log (with frequent items) | 05.11.2016 | 08.11.2016      |  3 days | 

@@ -16,7 +16,6 @@ Issue tracking, visualizing and time estimation tool. Zenhub is great for many r
 Mockup and interface design tool. Easy and fast. Used Balsamiq to design the mockups of the project and added the images to [mockups folder](https://github.com/yaseminalpay/Fall2016Swe573_YaseminAlpay/tree/master/Mockups). 
 
 ##Development
-##Development
 The project is developed in [Eclipse Neon.1](https://www.eclipse.org/downloads/download.php?file=/oomph/epp/neon/R1/eclipse-inst-win64.exe) with [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and [Tomcat](https://tomcat.apache.org/download-90.cgi).
 
 Spring MVC in the back-end and bootstrap in the front-end. For more info about setting up Spring MVC + Bootstrap, please click [here](https://github.com/yaseminalpay/Fall2016Swe573_YaseminAlpay/wiki/03.01-Working-with-Spring-MVC-and-Bootstrap).

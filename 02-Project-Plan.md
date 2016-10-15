@@ -2,12 +2,12 @@
 | :------------- |:-------------| -----:|-------------------|-------------- |----------
 |**Project Environment Setup** | 26.09.2016 | 03.10.2016      |  1 week | 1
 |**Requirements Elicitation** | 03.10.2016 | 10.10.2016      |  1 week | 2
-|**Design** | 10.10.2016 | 17.10.2016      |  1 week | 
-|**Development** | 17.10.2016 | 29.11.2016      |  6 weeks | 
-|--- Kick off & Basic Home Page Layout| 17.10.2016 | 29.11.2016      |  1 week | 
-|--- User Profile| 17.10.2016 | 19.10.2016      |  1 week | 
-|--- Creating Food Log | 19.10.2016 | 01.11.2016      |  2 weeks | 
-|--------- Retrieval from USDA API| 19.10.2016 | 24.10.2016      |  1 week | 
+|**Design** | 10.10.2016 | 13.10.2016      |  3 days | 
+|**Development** | 13.10.2016 | 29.11.2016      |  6 weeks | 
+|--- Kick off & Basic Home Page Layout| 13.10.2016 | 18.10.2016      |  1 week | 
+|--- User Profile| 18.10.2016 | 21.10.2016      |  4 days | 
+|--- Creating Food Log | 21.10.2016 | 01.11.2016      | 10 days | 
+|--------- Retrieval from USDA API| 21.10.2016 | 24.10.2016      |  4 days | 
 |--------- Search Box and Calculate Calories| 24.10.2016 | 28.10.2016      |  4 days | 
 |--------- Creating DB for Food Log | 28.10.2016 | 01.11.2016      |  3 days |
 |--- Creating Activity Log| 01.11.2016 | 08.11.2016      |  1 week |

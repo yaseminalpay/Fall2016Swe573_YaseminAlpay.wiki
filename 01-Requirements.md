@@ -19,20 +19,21 @@ Database will be used as an external DB to fetch food related nutritional data.
       * Weight (Mandatory)
       * Desired weight
       * Notes (Free text)
-    2. Goal calorie should be calculated automatically by information entered by the user. This goal calorie should be viewed in the profile.
-    3. BMI should be calculated automatically by the formula BMI = Mass(kg) / Height(m)^2.
+    2. BMI should be calculated automatically by the formula BMI = Mass(kg) / Height(m)^2.
   2. User should be able to update the profile.
     1. User should be able to update weight as they lose or gain weight. 
-    2. User should be able to update the goal calorie.
-    3. BMI should not be editable manually but should be calculated again if weight or height information is changed.
+    2. BMI should not be editable manually but should be calculated again if weight or height information is changed.
+3. User should have goal calories and the amount of macro/micronutritions for the day.
+    1. Initially, goal calorie should be calculated automatically by the user's weight, height and gender info.
+    2. If the user wants to change these goals, he/she should be able to do so.
 3. User must have a food log where he/she can enter food and view its details.
     1. User should search for food from USDA database. User should enter the food name and possible list should appear.
     2. User should also add food from "My Meals". (see Functional Requirement-4)
     3. Frequently searched food items should appear on the top of the list. 
-    4. Food list should contain food name with nutritional info. (Macronutrients like protein, carb, fat and micronutrients like iron, calcium etc. )
+    4. Search result (food list) should contain food name with nutritional info. (Macronutrients like protein, carb, fat and micronutrients like iron, calcium etc. )
     5. After user finds the food from the list, he/she should choose the quantity of the food. The unit of the quantity of the food may change with respect to what is provided in USDA database. Total calorie of the item will be calculated by quantity and food automatically.
     6. User should enter food to today's log. He/she can also view the log and edit the log (Deleting existing items and edit items' quantities)
-    7. User should view all the macronutrition and micronutrition details of the food items in the log. This should be possible by clicking the item in the list. Other than that, only basic calorie info of the food item is shown. 
+    7. The food log should contain the brief information about the food. (Food name and calories only). User should view all the macronutrition and micronutrition details of the food items in the log by clicking the item in the list. 
 
 4. My Meals: User should create his/her own meals.
    User should be able to prepare special meals. Meal contains more than 1 food, so it will be easier for the user to add these food to the log, if the user has a habit of eating similar food everytime (The user will add the meal, instead of adding every food in the meal one by one).
@@ -44,6 +45,8 @@ Database will be used as an external DB to fetch food related nutritional data.
           * You have consumed %60 of your goal calorie. %40 (1100 cal) left. 
 
           * You have consumed %45 of your goal fat. %55 (170 gr) left.
+
+     Above example indicates the approach, representation of the data may change. (Bar charts, pie charts etc)
 
 6. User should be able to add information about energy consumed. 
     1. User should search for the activity type in the system.

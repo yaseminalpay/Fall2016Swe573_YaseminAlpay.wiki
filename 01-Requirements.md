@@ -97,6 +97,6 @@ Database will be used as an external DB to fetch food related nutritional data.
 2. The system will be developed using Tomcat/Java.
 
 
-
+For user mockups, please click [here](https://github.com/yaseminalpay/Fall2016Swe573_YaseminAlpay/wiki/01.01-Mockups).
 
 

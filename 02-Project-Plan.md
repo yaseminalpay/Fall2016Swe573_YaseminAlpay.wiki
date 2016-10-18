@@ -1,4 +1,4 @@
-|  Task Name                 | Start Date     | Finish Date  | Duration | Related Milestone No 
+|  Task Name                 | Start Date     | Finish Date  | Duration | Milestone 
 | :------------- |:-------------| -----:|-------------------|-------------- |----------
 |**Project Environment Setup** | 26.09.2016 | 03.10.2016      |  1 week | 1
 |**Requirements Elicitation** | 03.10.2016 | 10.10.2016      |  1 week | 2

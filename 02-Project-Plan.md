@@ -6,10 +6,10 @@
 |**Development** | 13.10.2016 | 29.11.2016      |  6 weeks | 
 |--- Kick off & Basic Home Page Layout| 13.10.2016 | 18.10.2016      |  1 week | 3
 |--- User Profile| 18.10.2016 | 21.10.2016      |  4 days | 4
-|--- Creating Food Log | 21.10.2016 | 01.11.2016      | 10 days | 
-|--------- Retrieval from USDA API| 21.10.2016 | 24.10.2016      |  4 days | 
-|--------- Search Box and Calculate Calories| 24.10.2016 | 28.10.2016      |  4 days | 
-|--------- Creating DB for Food Log | 28.10.2016 | 01.11.2016      |  2 days |
+|--- Creating Food Log | 21.10.2016 | 01.11.2016      | 10 days | 4
+|--------- Retrieval from USDA API| 21.10.2016 | 24.10.2016      |  4 days | 4
+|--------- Search Box and Calculate Calories| 24.10.2016 | 28.10.2016      |  4 days | 4
+|--------- Creating DB for Food Log | 28.10.2016 | 01.11.2016      |  2 days | 4
 |--- Creating Activity Log| 01.11.2016 | 08.11.2016      |  1 week |
 |--------- Creating DB for Activity Log | 01.11.2016 | 05.11.2016      |  3 days |
 |--------- Search Box for Activity Log (with frequent items) | 05.11.2016 | 08.11.2016      |  3 days | 

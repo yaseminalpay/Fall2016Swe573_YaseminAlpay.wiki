@@ -1,4 +1,4 @@
-This is the Wiki page of the health tracker project. Edited with Markdown Language. For more information about Markdown language, click [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links). 
+This is the Wiki page of the health tracker project. 
 
 The web app will track food consumption and activities. USDA Food Database will be used for nutrition data.
 Users of the app will be able to create and track their profiles as they log their food and activities.
@@ -9,7 +9,7 @@ Every relevant information about the project will be included to this GitHub [re
 Project plan and time estimation for issues and tasks is in the [Project Plan](https://github.com/yaseminalpay/Fall2016Swe573_YaseminAlpay/wiki/02-Project-Plan) section.
 
 ---
-This page will be updated during the project development. 
+*Wiki pages are edited with Markdown Language. For more information about Markdown language, click [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links).  
 
 
 

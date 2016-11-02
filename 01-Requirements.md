@@ -4,28 +4,25 @@ Database will be used as an external DB to fetch food related nutritional data.
 
 ##Functional Requirements
 1. User must sign in/out to the system.
-  1. User should sign in to the system using e-mail and password.
-  2. If the user doesn't have an account yet, he/she will sign up using e-mail and password. This e-mail will be unique for all the users in the system. After sign up, user must create a profile. 
-  3. User should be able to sign out.
-  4. If the user doesn't remember the password, he/she should be able to recover the password by typing e-mail. Recover link should be sent to the user's e-mail.
-2. User must have a profile.
-  1. User must create a profile after sign up.
-    1. User should enter following information when creating profile:
-      * User Name (Mandatory)
-      * Name (Mandatory)
-      * Date of birth (Mandatory)
-      * Gender 
-      * Height (Mandatory)
-      * Weight (Mandatory)
-      * Desired weight
-      * Notes (Free text)
-    2. BMI should be calculated automatically by the formula BMI = Mass(kg) / Height(m)^2.
-  2. User should be able to update the profile.
-    1. User should be able to update weight as they lose or gain weight. 
-    2. BMI should not be editable manually but should be calculated again if weight or height information is changed.
-3. User should have goal calories and the amount of macro/micronutritions for the day.
-    1. Initially, goal calorie should be calculated automatically by the user's weight, height and gender info.
-    2. If the user wants to change these goals, he/she should be able to do so.
+  1. User shall be able to sign in to the system using e-mail and password that were specified during their registration.
+  2. A user shall be able to register to the system with an email, password, and profile information (e-mails must be unique). (See Req 2 for profile information) 
+  3. User shall be able to sign out of the system.
+  4. User shall be able to recover the password by entering e-mail information. This e-mail shall be used to request a recover link.
+2. User shall be able to enter profile information including user name, name, date of birth, gender, height, weight, and notes. Entering gender, desired weight and notes are optional.
+  1. A user shall be able to enter their birth date as day, month, and  year. The system shall store the birth date as "YYYY-MM-DD".
+  2. A user shall be able to enter their weight in kilograms as a real number with 1 decimal position.
+  3. A user shall be able to enter their height as a positive number corresponding the centimeters. 
+  4. A user shall be able to enter free text notes about himself/herself.
+  5. A user shall be able to modify their profile information.
+    1. The user shall be able edit to make corrections.
+    2. The user shall be able to edit weight, height, birth date, gender, or notes to correct errors.
+    2. The user shall be able to update weight information to record change in weight.
+    3. The system shall record updates to weight by appending it to a historical record. 
+3. The system shall compute the BMI of the user with the formula BMI = Mass(kg) / Height(m)^2 whenever a change in weight (or edit in height) occurs.  
+4. A user shall be able to set goals in the system. 
+    1. The user shall be able to set desired weight. 
+    2. The user shall be able to specify the number of calories, and the amounts of macro and micronutrients they want to consume in a given day. 
+    2. For users who have not set goals, the system shall set goals for calories, and the amounts of macro and micronutrients based on their gender, weight and height (using what resource??)
 3. User must have a food log where he/she can enter food and view its details.
     1. User should search for food from USDA database. User should enter the food name and possible list should appear.
     2. User should also add food from "My Meals". (see Functional Requirement-4)

@@ -18,7 +18,10 @@ Mockup and interface design tool. Easy and fast. Used Balsamiq to design the moc
 ##Development
 
 ###[IntelliJ IDEA](https://www.jetbrains.com/idea/) 
-Helpful IDE for configuring and developing Spring Boot (and many other) web applications.
+Helpful IDE for configuring and developing Spring projects.
+
+###MySQL Workbench
+Easy MySQL tool to create database tables and query data.
 
 ###[Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) 
 The latest JDK.
@@ -26,5 +29,4 @@ The latest JDK.
 ###[Tomcat](https://tomcat.apache.org/download-90.cgi)
 Application Server
 
-### [Spring Boot](https://spring.io/)
-Framework
+

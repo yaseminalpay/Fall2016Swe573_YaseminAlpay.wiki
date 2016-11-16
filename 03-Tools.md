@@ -20,7 +20,7 @@ Mockup and interface design tool. Easy and fast. Used Balsamiq to design the moc
 ###[IntelliJ IDEA](https://www.jetbrains.com/idea/) 
 Helpful IDE for configuring and developing Spring projects.
 
-###MySQL Workbench
+###[MySQL Workbench](https://dev.mysql.com/downloads/installer/)
 Easy MySQL tool to create database tables and query data.
 
 ###[Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) 

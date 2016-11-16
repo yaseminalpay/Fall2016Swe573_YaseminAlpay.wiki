@@ -3,8 +3,10 @@
 |**Project Environment Setup** | 26.09.2016 | 03.10.2016      |  1 week | 1
 |**Requirements Elicitation** | 03.10.2016 | 10.10.2016      |  1 week | 2
 |**Design** | 10.10.2016 | 13.10.2016      |  3 days | 3
-|**Development** | 13.10.2016 | 29.11.2016      |  6 weeks | 
-|--- Kick off & Basic Home Page Layout| 13.10.2016 | 18.10.2016      |  1 week | 3
+|**Development Kick off**| 13.10.2016 | 10.11.2016      |  4 weeks | 3
+|--- Spring configuration| 13.10.2016 | 27.10.2016      |  2 weeks | 4
+|--- MySql and Hibernate Configuration | 27.10.2016 | 10.11.2016      | 2 weeks | 4
+|**Development** | 13.10.2016 | 29.11.2016      |  6 weeks | 3
 |--- User Profile| 18.10.2016 | 21.10.2016      |  4 days | 4
 |--- Creating Food Log | 21.10.2016 | 01.11.2016      | 10 days | 4
 |--------- Retrieval from USDA API| 21.10.2016 | 24.10.2016      |  4 days | 4

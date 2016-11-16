@@ -23,19 +23,18 @@ Database will be used as an external DB to fetch food related nutritional data.
     1. The user shall be able to set desired weight. 
     2. The user shall be able to specify the number of calories, and the amounts of macro and micronutrients they want to consume in a given day. 
     2. For users who have not set goals, the system shall set goals for calories, and the amounts of macro and micronutrients based on their gender, weight and height (using what resource??)
-3. User must have a food log where he/she can enter food and view its details.
-    1. User should search for food from USDA database. User should enter the food name and possible list should appear.
-    2. User should also add food from "My Meals". (see Functional Requirement-4)
-    3. Frequently searched food items should appear on the top of the list. 
-    4. Search result (food list) should contain food name with nutritional info. (Macronutrients like protein, carb, fat and micronutrients like iron, calcium etc. )
-    5. After user finds the food from the list, he/she should choose the quantity of the food. The unit of the quantity of the food may change with respect to what is provided in USDA database. Total calorie of the item will be calculated by quantity and food automatically.
-    6. User should enter food to today's log. He/she can also view the log and edit the log (Deleting existing items and edit items' quantities)
-    7. The food log should contain the brief information about the food. (Food name and calories only). User should view all the macronutrition and micronutrition details of the food items in the log by clicking the item in the log. 
+3. User shall have a food log where he/she can enter food and view its details.
+    1. User shall search for food from USDA database. 
+    2. User shall also be able to add food from "My Meals". (see Functional Requirement-6)
+    3. Search result (food list) shall contain food name with nutritional info. (Macronutrients like protein, carb, fat and micronutrients like iron, calcium etc. )
+    5. After user finds the food from the list, he/she shall choose the quantity of the food. The unit of the quantity of the food may change with respect to what is provided in USDA database. System shall calculate the total calorie of the item will automatically by calorie and quantity.
+    6. User shall enter food to today's log. He/she can also view the log and edit the log (Deleting existing items and edit items' quantities)
+    7. The food log shall contain the brief information about the food. (Food name and calories only). User shall view all the macronutrition and micronutrition details of the food items in the log by clicking the item in the log. 
 
-4. My Meals: User should create his/her own meals.
-   User should be able to prepare special meals. Meal contains more than 1 food, so it will be easier for the user to add these food to the log, if the user has a habit of eating similar food everytime (The user will add the meal, instead of adding every food in the meal one by one).
+4. My Meals: User shall create his/her own meals.
+   User shall be able to prepare special meals. Meal contains more than 1 food, so it will be easier for the user to add these food to the log, if the user has a habit of eating similar food everytime (The user will add the meal, instead of adding every food in the meal one by one).
  
-5. User should be able to see the goal calorie and goal nutrition info for the day. System will give feedback to the user of the consumption of calorie, macronutrition values (fat, carb, protein) and micronutrition values as percentage. 
+5. User shall be able to see the goal calorie and goal nutrition info for the day. System will give feedback to the user of the consumption of calorie, macronutrition values (fat, carb, protein) and micronutrition values as percentage. 
 
      Example: 
 
@@ -45,16 +44,15 @@ Database will be used as an external DB to fetch food related nutritional data.
 
      Above example indicates the approach, representation of the data may change. (Bar charts, pie charts etc)
 
-6. User should be able to add information about energy consumed. 
-    1. User should search for the activity type in the system.
-    2. User should find the type of activity in the possible list.
-    3. Frequently searched activities should appear on the top of the list. 
-    4. User should select the activity and total time and add it to the activity log. Total energy expenditure should be calculated according to this information.
-    5. In the activity log, items will be shown as:
+6. User shall be able to add information about energy consumed. 
+    1. User shall search for the activity type in the system.
+    2. User shall find the type of activity in the possible list.
+    3. User shall select the activity and total time and add it to the activity log. Total energy expenditure should be calculated according to this information.
+    4. In the activity log, items will be shown as:
 
             1 hour 10 min of Running. (-150 cal)    
 
-7. Food & energy updates must be kept as a history.
+7. Food & energy updates shall be kept as a history.
 
   User should see the food & activity log. He/she can pick a date to see how many calories spent, what was eaten and which sport was done that day. This log will be similar to today's log, only difference is that user can pick the date. Items can be edited and deleted, like in "Today's Log."
 
